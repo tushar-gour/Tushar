@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-24T08:52:30.769346+00:00",
+  "generatedAt": "2026-11-25T07:28:01.287046+00:00",
   "user": "tushar-gour",
   "repositories": {
     "total": 93,
     "visibility": "PUBLIC + PRIVATE"
   },
   "contributions": {
-    "total365": 3313,
-    "activeDays": 239,
+    "total365": 3330,
+    "activeDays": 240,
     "peakWeek": 227,
-    "currentWeek": 17,
+    "currentWeek": 34,
     "weeklyPulse": [
       3,
       29,
@@ -62,26 +62,26 @@
       8,
       0,
       13,
-      17
+      34
     ]
   },
   "languages": {
-    "totalBytes": 9420730,
+    "totalBytes": 9468399,
     "breakdown": [
       {
         "language": "JavaScript",
-        "bytes": 3841751,
-        "percentage": 40.8
+        "bytes": 3871766,
+        "percentage": 40.9
       },
       {
         "language": "TypeScript",
         "bytes": 3299779,
-        "percentage": 35.0
+        "percentage": 34.9
       },
       {
         "language": "Dart",
         "bytes": 1846238,
-        "percentage": 19.6
+        "percentage": 19.5
       },
       {
         "language": "C++",
@@ -95,8 +95,8 @@
       },
       {
         "language": "Other",
-        "bytes": 144646,
-        "percentage": 1.5
+        "bytes": 162300,
+        "percentage": 1.6
       }
     ]
   }
