@@ -19,19 +19,19 @@
   <!-- Stacked Full-Width Spectrum Bar with Gaps (y=76, h=30, w=1116) -->
   <g transform="translate(42, 76)">
     <rect width="1116" height="30" rx="6" fill="#F8FAFC" stroke="#E1E4E8" stroke-width="1"/>
-    <rect x="0" y="0" width="426" height="30" rx="5" fill="#C97B4B"/>
-    <rect x="431" y="0" width="411" height="30" rx="5" fill="#2B6CB0"/>
-    <rect x="847" y="0" width="202" height="30" rx="5" fill="#319795"/>
-    <rect x="1054" y="0" width="20" height="30" rx="5" fill="#805AD5"/>
-    <rect x="1079" y="0" width="10" height="30" rx="5" fill="#DD6B20"/>
-    <rect x="1094" y="0" width="22" height="30" rx="5" fill="#A0AEC0"/>
+    <rect x="0" y="0" width="425" height="30" rx="5" fill="#C97B4B"/>
+    <rect x="430" y="0" width="411" height="30" rx="5" fill="#2B6CB0"/>
+    <rect x="846" y="0" width="202" height="30" rx="5" fill="#319795"/>
+    <rect x="1053" y="0" width="20" height="30" rx="5" fill="#805AD5"/>
+    <rect x="1078" y="0" width="10" height="30" rx="5" fill="#DD6B20"/>
+    <rect x="1093" y="0" width="23" height="30" rx="5" fill="#A0AEC0"/>
   </g>
 
   <!-- Two-Column Language Details Grid -->
   <!-- JavaScript -->
   <circle cx="52" cy="160" r="8" fill="#C97B4B"/>
   <text class="s" x="72" y="167" font-size="22" font-weight="700" fill="#1F2328">JavaScript</text>
-  <text class="m" x="420" y="167" font-size="22" font-weight="800" fill="#C97B4B" text-anchor="end">39.1%</text>
+  <text class="m" x="420" y="167" font-size="22" font-weight="800" fill="#C97B4B" text-anchor="end">39.0%</text>
   <text class="m" x="540" y="167" font-size="18" font-weight="600" fill="#6E7781" text-anchor="end">3,875,192 B</text>
   <rect x="72" y="180" width="468" height="10" rx="5" fill="#E1E4E8"/>
   <rect x="72" y="180" width="182" height="10" rx="5" fill="#C97B4B"/>
@@ -66,8 +66,8 @@
   <!-- Other -->
   <circle cx="642" cy="330" r="8" fill="#A0AEC0"/>
   <text class="s" x="662" y="337" font-size="22" font-weight="700" fill="#1F2328">Other</text>
-  <text class="m" x="1010" y="337" font-size="22" font-weight="800" fill="#A0AEC0" text-anchor="end">1.7%</text>
-  <text class="m" x="1130" y="337" font-size="18" font-weight="600" fill="#6E7781" text-anchor="end">166,754 B</text>
+  <text class="m" x="1010" y="337" font-size="22" font-weight="800" fill="#A0AEC0" text-anchor="end">1.8%</text>
+  <text class="m" x="1130" y="337" font-size="18" font-weight="600" fill="#6E7781" text-anchor="end">171,627 B</text>
   <rect x="662" y="350" width="468" height="10" rx="5" fill="#E1E4E8"/>
-  <rect x="662" y="350" width="7" height="10" rx="5" fill="#A0AEC0"/>
+  <rect x="662" y="350" width="8" height="10" rx="5" fill="#A0AEC0"/>
 </svg>
