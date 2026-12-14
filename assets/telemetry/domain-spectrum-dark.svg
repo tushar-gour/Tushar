@@ -60,7 +60,7 @@
   <circle cx="642" cy="245" r="8" fill="#4A6070"/>
   <text class="s" x="662" y="252" font-size="22" font-weight="700" fill="#EDE8DF">Python</text>
   <text class="m" x="1010" y="252" font-size="22" font-weight="800" fill="#4A6070" text-anchor="end">1.6%</text>
-  <text class="m" x="1130" y="252" font-size="18" font-weight="600" fill="#4A6074" text-anchor="end">164,808 B</text>
+  <text class="m" x="1130" y="252" font-size="18" font-weight="600" fill="#4A6074" text-anchor="end">167,937 B</text>
   <rect x="662" y="265" width="468" height="10" rx="5" fill="#192230"/>
   <rect x="662" y="265" width="7" height="10" rx="5" fill="#4A6070"/>
   <!-- Other -->
